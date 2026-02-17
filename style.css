@@ -1,86 +1,118 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
+/* Global Styles */
 body {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
-  text-align: center;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121212; /* dark background */
+  color: #ffffff; /* white text */
 }
 
 header {
-  padding: 30px;
-  background: rgba(0,0,0,0.3);
+  text-align: center;
+  padding: 20px;
+  background-color: #1f1f1f; /* slightly lighter header */
+  border-bottom: 2px solid #333;
+}
+
+header h2 {
+  margin: 5px 0;
 }
 
 nav {
-  background: rgba(0,0,0,0.4);
-  padding: 15px;
+  display: flex;
+  justify-content: center;
+  background-color: #1f1f1f;
+  border-bottom: 2px solid #333;
 }
 
 nav a {
-  color: white;
-  margin: 0 15px;
+  margin: 10px 20px;
   text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  transition: color 0.3s;
 }
 
 nav a:hover {
-  color: yellow;
+  color: #00bfff; /* highlight color on hover */
 }
 
 .section {
-  padding: 60px 20px;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #1f1f1f; /* section box */
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+h2 {
+  color: #00bfff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 5px 0;
 }
 
 .card {
-  background: rgba(255,255,255,0.1);
-  padding: 20px;
-  margin: 20px auto;
-  width: 80%;
-  border-radius: 10px;
-  transition: 0.4s;
-}
-
-.card:hover {
-  transform: scale(1.05);
+  background-color: #2c2c2c;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #444;
 }
 
 button {
-  padding: 8px 15px;
-  margin-top: 10px;
+  background-color: #00bfff;
+  color: #fff;
   border: none;
+  padding: 8px 12px;
   border-radius: 5px;
   cursor: pointer;
+  margin-top: 10px;
 }
 
 button:hover {
-  background-color: yellow;
+  background-color: #009acd;
 }
 
-input, textarea {
-  width: 60%;
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin: 8px 0;
   padding: 10px;
-  margin: 10px;
   border-radius: 5px;
-  border: none;
+  border: 1px solid #555;
+  background-color: #2c2c2c;
+  color: #fff;
 }
 
+form button {
+  width: 150px;
+  align-self: flex-start;
+}
+
+/* Footer */
 footer {
-  padding: 20px;
-  background: rgba(0,0,0,0.4);
+  text-align: center;
+  padding: 15px;
+  background-color: #1f1f1f;
+  border-top: 2px solid #333;
+  margin-top: 30px;
 }
 
-/* Animation */
+/* Hidden class for animation (optional) */
 .hidden {
-  opacity: 0;
-  transform: translateY(50px);
-  transition: all 1s;
-}
-
-.show {
   opacity: 1;
-  transform: translateY(0);
+  transition: opacity 0.6s ease-in-out;
 }
