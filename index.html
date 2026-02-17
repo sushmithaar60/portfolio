@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sushmitha A R | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Sushmitha A R</h2>
+  <p>USN: 1VA23CD103</p>
+  <p>📞 9980196184 | ✉ sushmithaalampalli1@gmail.com</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section hidden">
+  <h2>About Me</h2>
+  <p>
+    I am an enthusiastic Data Science student with strong interest in data analytics and visualization.
+    Skilled in Excel, Power BI, Tableau, and Python, I enjoy transforming raw data into meaningful insights.
+    I have worked on projects like Automated Attendance using OpenCV and continuously strive to improve my analytical and technical skills.
+    My goal is to build a career in Data Analytics and contribute to data-driven decision-making.
+  </p>
+</section>
+
+<section id="education" class="section hidden">
+  <h2>Education</h2>
+  <p>3rd Year B.E in CSE (Data Science)</p>
+  <p>Sai Vidya Institute of Technology</p>
+</section>
+
+<section id="projects" class="section hidden">
+  <h2>Projects</h2>
+
+  <div id="project-list">
+    <div class="card">
+      <h3>Automated Attendance System</h3>
+      <p>
+        AI-based solution developed using Python and OpenCV that automatically marks attendance through real-time face recognition.
+        If an unknown face is detected, the system sends a real-time email alert to the respective faculty/admin.
+      </p>
+      <button onclick="deleteProject(this)">Delete</button>
+    </div>
+  </div>
+
+  <button onclick="addProject()">+ Add Project</button>
+</section>
+
+<section id="skills" class="section hidden">
+  <h2>Skills & Tools</h2>
+  <p><strong>Languages:</strong> Python, C</p>
+  <p><strong>Tools:</strong> Excel, Power BI, Tableau</p>
+</section>
+
+<section id="contact" class="section hidden">
+  <h2>Contact Me</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Sushmitha A R | Portfolio Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
